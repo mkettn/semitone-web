@@ -39,6 +39,10 @@ class RecordAudioCapture implements AudioCapture {
         encoder: AudioEncoder.pcm16bits,
         sampleRate: sampleRate,
         numChannels: 1,
+        // record_android's Bluetooth SCO receiver can answer the start call
+        // twice ("Reply already submitted") and crash the app when a
+        // headset is paired. A tuner has no use for SCO routing anyway.
+        androidConfig: const AndroidRecordConfig(manageBluetooth: false),
       ),
     );
   }
