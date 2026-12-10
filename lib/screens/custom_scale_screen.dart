@@ -4,7 +4,7 @@
 // caller awaits, which is the whole point of that queue existing.
 // ignore_for_file: discarded_futures, unawaited_futures
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
 import '../models/scale_degree.dart';

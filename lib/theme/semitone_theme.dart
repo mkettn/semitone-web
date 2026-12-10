@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Colour palette ported from the original Semitone Android app
 /// (src/main/res/values/colors.xml).
@@ -58,13 +58,8 @@ ThemeData buildSemitoneTheme() {
             : SemitoneColors.grey2,
       ),
     ),
-    cardTheme: const CardThemeData(
-      color: SemitoneColors.grey1,
-      elevation: 0,
-    ),
-    dialogTheme: const DialogThemeData(
-      backgroundColor: SemitoneColors.grey1,
-    ),
+    cardTheme: const CardThemeData(color: SemitoneColors.grey1, elevation: 0),
+    dialogTheme: const DialogThemeData(backgroundColor: SemitoneColors.grey1),
     inputDecorationTheme: const InputDecorationTheme(
       filled: true,
       fillColor: SemitoneColors.grey2,

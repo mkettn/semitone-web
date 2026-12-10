@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
 import '../theme/semitone_theme.dart';
@@ -20,9 +20,7 @@ class CentErrorBar extends StatelessWidget {
         SizedBox(
           height: height,
           width: double.infinity,
-          child: CustomPaint(
-            painter: _CentErrorPainter(errorCents / 100),
-          ),
+          child: CustomPaint(painter: _CentErrorPainter(errorCents / 100)),
         ),
         Padding(
           padding: const EdgeInsets.only(top: 4),
